@@ -1,0 +1,95 @@
+.categories-section {
+  margin-block: 80px;
+}
+
+.categories-section-title {
+  font-size: 34px;
+  margin-block: 0;
+}
+
+.categories-section-subtitle {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #797979;
+}
+
+.categories-container {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.category-card {
+  flex: 1 1 130px;
+  max-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  padding: 18px 12px;
+}
+
+.category-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.category-name {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #2b2f42;
+}
+
+/* Ngjyrat sipas kategorive */
+.cat-tech .category-icon {
+  background-color: #eaf3ff;
+  color: #3b82f6;
+}
+
+.cat-marketing .category-icon {
+  background-color: #e6f7f1;
+  color: #10b981;
+}
+
+.cat-design .category-icon {
+  background-color: #fdecef;
+  color: #f43f5e;
+}
+
+.cat-finance .category-icon {
+  background-color: #fff3e6;
+  color: #f59e0b;
+}
+
+.cat-hr .category-icon {
+  background-color: #efecff;
+  color: #6366f1;
+}
+
+.cat-admin .category-icon {
+  background-color: #e8f8f0;
+  color: #059669;
+}
+
+.category-card {
+  flex: 1 1 130px;
+  max-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  padding: 18px 12px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}

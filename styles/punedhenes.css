@@ -1,0 +1,50 @@
+.punedhenes-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 30px 40px;
+  border-radius: 20px;
+  background-color: #e8f4f8;
+  margin-bottom: 80px;
+}
+
+.punedhenes-image {
+  width: 150px;
+  height: auto;
+  padding: 0px 50px;
+}
+
+.punedhenes-content {
+  flex: 1 1 300px;
+  padding: 30px 60px;
+}
+
+.punedhenes-title {
+  font-size: 34px;
+  margin-block: 0 10px;
+  color: #1a1d2e;
+}
+
+.punedhenes-text {
+  font-size: 17px;
+  margin: 0;
+  max-width: 460px;
+  line-height: 1.5;
+  color: #797979;
+}
+
+.punedhenes-button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 28px;
+  border-radius: 12px;
+  background-color: #17a398;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-right: 50px;
+}
