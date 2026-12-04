@@ -15,7 +15,7 @@
 
 </head>
 <body>
-  <main class="main">
+  <header class="header">
     <nav class="navbar">
       <div class="logo">
         <i class="fa-solid fa-briefcase"></i>
@@ -26,17 +26,20 @@
         <li class="nav-link">Punet</li>
         <li class="nav-link">Kompanite</li>
         <li class="nav-link">Rreth nesh</li>
+        <li class="nav-link"><a href="contact/contact.html">Kontakt</a></li>
       </ul>
       <div class="auth-btns">
         <a href="index.html" class="login-btn">
           <i class="fa-solid fa-right-to-bracket"></i> Kycu
         </a>
-        <a href="index.html" class="register-btn">
-          <i class="fa-solid fa-user-plus"></i>  Regjistrohu
+        <a href="auth/register.html" class="register-btn">
+          <i class="fa-solid fa-user-plus"></i> Regjistrohu
         </a>
       </div>
     </nav>
+  </header>
 
+  <main class="main">
     <section class="hero-section">
       <div class="hero-container">
         <div class="left-side">
@@ -93,7 +96,7 @@
       </div>
     </section>
 
-    <section class="jobs-section">
+    <section class="jobs-section" id="punet">
       <h2 class="jobs-section-title">Punet me te kerkuara</h2>
       <p class="jobs-section-subtitle">Zbulo mundesi te reja pune nga kompanite me te mira</p>
 
@@ -188,139 +191,138 @@
       </div>
     </section>
 
-<section class="categories-section">
-  <h2 class="categories-section-title">Kategorite kryesore</h2>
-  <p class="categories-section-subtitle">Eksploro punët sipas fushës së interesit tënd</p>
+    <section class="categories-section">
+      <h2 class="categories-section-title">Kategorite kryesore</h2>
+      <p class="categories-section-subtitle">Eksploro punët sipas fushës së interesit tënd</p>
 
-  <div class="categories-container">
-    <a class="category-card cat-tech">
-      <div class="category-icon">
-        <i class="fa-solid fa-laptop"></i>
+      <div class="categories-container">
+        <a class="category-card cat-tech">
+          <div class="category-icon">
+            <i class="fa-solid fa-laptop"></i>
+          </div>
+          <span class="category-name">Teknologji<br />& IT</span>
+        </a>
+
+        <a class="category-card cat-marketing">
+          <div class="category-icon">
+            <i class="fa-solid fa-bullhorn"></i>
+          </div>
+          <span class="category-name">Marketing<br />& Komunikim</span>
+        </a>
+
+        <a class="category-card cat-design">
+          <div class="category-icon">
+            <i class="fa-solid fa-palette"></i>
+          </div>
+          <span class="category-name">Dizajn<br />& Kreativitet</span>
+        </a>
+
+        <a class="category-card cat-finance">
+          <div class="category-icon">
+            <i class="fa-solid fa-chart-column"></i>
+          </div>
+          <span class="category-name">Financa<br />& Kontabilitet</span>
+        </a>
+
+        <a class="category-card cat-hr">
+          <div class="category-icon">
+            <i class="fa-solid fa-user-group"></i>
+          </div>
+          <span class="category-name">Burime<br />Njerëzore</span>
+        </a>
+
+        <a class="category-card cat-admin">
+          <div class="category-icon">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+          <span class="category-name">Administratë<br />& Menaxhim</span>
+        </a>
       </div>
-      <span class="category-name">Teknologji<br />& IT</span>
-    </a>
+    </section>
 
-    <a class="category-card cat-marketing">
-      <div class="category-icon">
-        <i class="fa-solid fa-bullhorn"></i>
+    <section class="punedhenes-section">
+      <img src="../img/punedhenes-img.png" alt="Ilustrim i një ndërtese kompanie" class="punedhenes-image"/>
+
+      <div class="punedhenes-content">
+        <h2 class="punedhenes-title">Jeni punëdhënës?</h2>
+        <p class="punedhenes-text">
+          Postoni shpalljet tuaja të punës dhe gjeni kandidatët më të përshtatshëm për ekipin tuaj.
+        </p>
       </div>
-      <span class="category-name">Marketing<br />& Komunikim</span>
-    </a>
 
-    <a class="category-card cat-design">
-      <div class="category-icon">
-        <i class="fa-solid fa-palette"></i>
-      </div>
-      <span class="category-name">Dizajn<br />& Kreativitet</span>
-    </a>
-
-    <a class="category-card cat-finance">
-      <div class="category-icon">
-        <i class="fa-solid fa-chart-column"></i>
-      </div>
-      <span class="category-name">Financa<br />& Kontabilitet</span>
-    </a>
-
-    <a class="category-card cat-hr">
-      <div class="category-icon">
-        <i class="fa-solid fa-user-group"></i>
-      </div>
-      <span class="category-name">Burime<br />Njerëzore</span>
-    </a>
-
-    <a class="category-card cat-admin">
-      <div class="category-icon">
-        <i class="fa-solid fa-gear"></i>
-      </div>
-      <span class="category-name">Administratë<br />& Menaxhim</span>
-    </a>
-  </div>
-</section>
-
-<section class="punedhenes-section">
-  <img src="../img/punedhenes-img.png" alt="Ilustrim i një ndërtese kompanie" class="punedhenes-image"/>
-
-  <div class="punedhenes-content">
-    <h2 class="punedhenes-title">Jeni punëdhënës?</h2>
-    <p class="punedhenes-text">
-      Postoni shpalljet tuaja të punës dhe gjeni kandidatët më të përshtatshëm për ekipin tuaj.
-    </p>
-  </div>
-
-  <a class="punedhenes-button">
-    <i class="fa-solid fa-plus"></i>
-    Posto një punë
-  </a>
-</section>
-
-<footer class="footer">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <a class="footer-logo">
-        <i class="fa-solid fa-briefcase"></i>
-        <span>Puna<span class="footer-logo-accent">Ime</span></span>
+      <a class="punedhenes-button">
+        <i class="fa-solid fa-plus"></i>
+        Posto një punë
       </a>
-      <p class="footer-description">
-        Platforma që lidh talentet me mundësi e duhura të punës.
-      </p>
-    </div>
-
-    <nav class="footer-column" aria-label="Lidhje të shpejta">
-      <h3 class="footer-heading">Lidhje të shpejta</h3>
-      <ul class="footer-list">
-        <li><a class="footer-link">Ballina</a></li>
-        <li><a class="footer-link">Punët</a></li>
-        <li><a class="footer-link">Kompanitë</a></li>
-      </ul>
-    </nav>
-
-    <nav class="footer-column" aria-label="Rreth nesh">
-      <h3 class="footer-heading">Rreth nesh</h3>
-      <ul class="footer-list">
-        <li><a class="footer-link">Kush jemi</a></li>
-        <li><a class="footer-link">Si funksionon</a></li>
-        <li><a class="footer-link">Kushtet e përdorimit</a></li>
-      </ul>
-    </nav>
-
-    <address class="footer-column footer-contact">
-      <h3 class="footer-heading">Kontakt</h3>
-      <ul class="footer-list">
-        <li class="footer-contact-item">
-          <i class="fa-regular fa-envelope"></i>
-          <span>info@punaime.ks</span>
-        </li>
-        <li class="footer-contact-item">
-          <i class="fa-solid fa-phone"></i>
-          <span>+383 45 123 456</span>
-        </li>
-        <li class="footer-contact-item">
-          <i class="fa-solid fa-location-dot"></i>
-          <span>Prishtinë, Kosovë</span>
-        </li>
-      </ul>
-    </address>
-  </div>
-
-  <div class="footer-bottom">
-    <p class="footer-copyright">
-      &copy; 2026 PunaIme. Të gjitha të drejtat e rezervuara.
-    </p>
-
-    <div class="footer-social">
-      <a class="footer-social-link" aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin-in"></i>
-      </a>
-      <a class="footer-social-link" aria-label="Facebook">
-        <i class="fa-brands fa-facebook"></i>
-      </a>
-      <a class="footer-social-link" aria-label="Instagram">
-        <i class="fa-brands fa-instagram"></i>
-      </a>
-    </div>
-  </div>
-</footer>
-
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="footer-logo">
+          <i class="fa-solid fa-briefcase"></i>
+          <span>Puna<span class="footer-logo-accent">Ime</span></span>
+        </a>
+        <p class="footer-description">
+          Platforma që lidh talentet me mundësi e duhura të punës.
+        </p>
+      </div>
+
+      <nav class="footer-column">
+        <h3 class="footer-heading">Lidhje të shpejta</h3>
+        <ul class="footer-list">
+          <li><a class="footer-link">Ballina</a></li>
+          <li><a class="footer-link">Punët</a></li>
+          <li><a class="footer-link">Kompanitë</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-column">
+        <h3 class="footer-heading">Rreth nesh</h3>
+        <ul class="footer-list">
+          <li><a class="footer-link">Kush jemi</a></li>
+          <li><a class="footer-link">Si funksionon</a></li>
+          <li><a class="footer-link">Kushtet e përdorimit</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer-column footer-contact">
+        <h3 class="footer-heading">Kontakt</h3>
+        <ul class="footer-list">
+          <li class="footer-contact-item">
+            <i class="fa-regular fa-envelope"></i>
+            <span>info@punaime.ks</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+383 45 123 456</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Prishtinë, Kosovë</span>
+          </li>
+        </ul>
+      </address>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        &copy; 2026 PunaIme. Të gjitha të drejtat e rezervuara.
+      </p>
+
+      <div class="footer-social">
+        <a class="footer-social-link">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a class="footer-social-link">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a class="footer-social-link">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

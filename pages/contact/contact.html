@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | Puna Ime</title>
+  <link rel="stylesheet" href="../../styles/general.css">
+  <link rel="stylesheet" href="../../styles/navbar.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="../../styles/forms.css">
+  <link rel="stylesheet" href="../../styles/contact/contact.css">
+  <script src="../../js/script.js" defer></script>
+</head>
+<body class="form-page">
+  <header class="header">
+    <nav class="navbar" aria-label="Navigimi kryesor">
+      <div class="logo">
+        <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+        Puna <span class="highlighted-text">Ime</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Ballina</a></li>
+        <li><a href="../index.html#punet">Punet</a></li>
+        <li>Kompanite</li>
+        <li>Rreth nesh</li>
+        <li><a class="active" href="contact.html" aria-current="page">Kontakt</a></li>
+      </ul>
+      <div class="auth-btns">
+        <span class="login-btn"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Kyçu</span>
+        <a href="../auth/register.html" class="register-btn">
+          <i class="fa-solid fa-user-plus" aria-hidden="true"></i> Regjistrohu
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="form-layout">
+    <section class="form-card contact-card" aria-labelledby="contact-title">
+      <h1 id="contact-title">Na kontakto</h1>
+      <p class="form-intro">Ke pyetje per nje shpallje ose per publikimin e nje pune? Na shkruaj.</p>
+      <form class="stacked-form" data-local-form
+            data-submit-message="Formulari eshte plotesuar. Per te derguar mesazhin, perdor adresen e emailit me poshte."
+            method="post">
+        <div class="form-field">
+          <label for="contact-name">Emri dhe mbiemri</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-email">Email</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-subject">Subjekti</label>
+          <input id="contact-subject" name="subject" type="text" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-message">Mesazhi</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="register-btn form-submit" type="submit" disabled>Dergo mesazhin</button>
+        <p class="form-status" role="status"></p>
+      </form>
+      <address class="contact-details">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        <a href="mailto:info@punaime.ks">info@punaime.ks</a>
+      </address>
+    </section>
+  </main>
+</body>
+</html>

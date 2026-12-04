@@ -30,6 +30,8 @@
   text-align: center;
   text-decoration: none;
   padding: 18px 12px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
 }
 
 .category-icon {
@@ -79,17 +81,4 @@
 .cat-admin .category-icon {
   background-color: #e8f8f0;
   color: #059669;
-}
-
-.category-card {
-  flex: 1 1 130px;
-  max-width: 180px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  text-decoration: none;
-  padding: 18px 12px;
-  border-radius: 14px;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
 }

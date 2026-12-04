@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regjistrohu | Puna Ime</title>
+  <link rel="stylesheet" href="../../styles/general.css">
+  <link rel="stylesheet" href="../../styles/navbar.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="../../styles/forms.css">
+  <link rel="stylesheet" href="../../styles/auth/register.css">
+  <script src="../../js/script.js" defer></script>
+</head>
+<body class="form-page">
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-briefcase"></i>
+        Puna <span class="highlighted-text">Ime</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Ballina</a></li>
+        <li><a href="../index.html#punet">Punet</a></li>
+        <li>Kompanite</li>
+        <li>Rreth nesh</li>
+        <li><a href="../contact/contact.html">Kontakt</a></li>
+      </ul>
+      <div class="auth-btns">
+        <span class="login-btn"><i class="fa-solid fa-right-to-bracket"></i> Kyçu</span>
+        <a href="register.html" class="register-btn">
+          <i class="fa-solid fa-user-plus"></i> Regjistrohu
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="form-layout">
+    <section class="form-card">
+      <h1 id="register-title">Krijo llogarine tende</h1>
+      <p class="form-intro">Regjistrohu si kandidat ose punedhenes.</p>
+
+      <form class="stacked-form" data-local-form method="post">
+        <div class="form-field">
+          <label for="full-name">Emri dhe mbiemri</label>
+          <input id="full-name" name="fullName" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="role">Lloji i llogarise</label>
+          <select id="role" name="role" required>
+            <option value="">Zgjidh llojin e llogarise</option>
+            <option value="candidate">Kandidat</option>
+            <option value="employer">Punedhenes</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="password">Fjalekalimi</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="new-password"
+                   minlength="8" required>
+            <button class="password-toggle" type="button">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+          <small id="password-hint">Perdor te pakten 8 karaktere.</small>
+        </div>
+        <button class="register-btn form-submit" type="submit">Regjistrohu</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

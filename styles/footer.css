@@ -1,12 +1,9 @@
 body {
   margin: 0;
-  overflow-x: hidden;
 }
 
 .footer {
   --container-width: 1500px; 
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
   box-sizing: border-box;
   background-color: #0f2a5c;
   color: #ffffff;

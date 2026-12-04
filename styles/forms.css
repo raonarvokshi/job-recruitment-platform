@@ -1,0 +1,118 @@
+.form-page {
+  margin: 0;
+  color: #102a43;
+  background-color: #f3f9fc;
+}
+
+.form-page .header {
+  padding-inline: clamp(16px, calc((100% - 1400px) / 2), 260px);
+  background-color: #fff;
+}
+
+.form-page .navbar,
+.form-page .nav-links,
+.form-page .auth-btns {
+  flex-wrap: wrap;
+}
+
+.form-page .navbar {
+  gap: 16px;
+  padding-block: 8px;
+}
+
+.form-page .nav-links {
+  padding: 0;
+}
+
+.form-page .auth-btns {
+  display: flex;
+  gap: 12px;
+}
+
+.form-page .login-btn {
+  margin: 0;
+}
+
+.form-layout {
+  display: flex;
+  justify-content: center;
+  padding: clamp(24px, 6vw, 72px) 16px;
+}
+
+.form-card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 480px;
+  padding: clamp(20px, 5vw, 36px);
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgba(16, 42, 67, 0.1);
+}
+
+.form-card h1 {
+  margin: 0;
+  color: #1c4976;
+  font-size: clamp(26px, 5vw, 34px);
+}
+
+.form-intro {
+  margin: 8px 0 24px;
+}
+
+.stacked-form,
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.stacked-form {
+  gap: 16px;
+}
+
+.form-field {
+  gap: 6px;
+}
+
+.form-field label {
+  font-weight: 700;
+}
+
+.form-field :is(input, select, textarea) {
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #9eafbd;
+  border-radius: 10px;
+  background-color: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.form-field :is(input, select, textarea):focus {
+  outline: none;
+}
+
+.form-field :is(input, select, textarea):focus-visible {
+  border-color: var(--primary-color);
+}
+
+.form-page :is(a, button):focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.form-submit {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.form-status {
+  margin: 0;
+}
+
+.form-status:empty {
+  display: none;
+}
