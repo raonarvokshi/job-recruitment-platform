@@ -1,0 +1,59 @@
+.form-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 48px;
+  box-sizing: border-box;
+}
+
+.form-card h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.form-intro {
+  margin-bottom: 32px;
+  font-size: 16px;
+}
+
+.stacked-form {
+  gap: 24px;
+}
+
+.form-field input {
+  min-height: 32px;
+  font-size: 16px;
+}
+
+.password-field {
+  position: relative;
+  width: 100%;
+}
+
+.password-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding-inline-end: 48px;
+}
+
+.form-submit {
+  min-height: 32px;
+  font-size: 17px;
+  margin-top: 8px;
+}
+
+.password-toggle {
+  position: absolute;
+  inset-block: 2px;
+  inset-inline-end: 2px;
+  width: 40px;
+  height: auto;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  background-color: #f3f9fc;
+}
