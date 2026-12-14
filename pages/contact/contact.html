@@ -4,15 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kontakt | Puna Ime</title>
-  <link rel="stylesheet" href="../../styles/general.css">
-  <link rel="stylesheet" href="../../styles/navbar.css">
+  <link rel="stylesheet" href="../../styles/shared/general.css">
+  <link rel="stylesheet" href="../../styles/shared/navbar.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-  <link rel="stylesheet" href="../../styles/forms.css">
+  <link rel="stylesheet" href="../../styles/shared/forms.css">
   <link rel="stylesheet" href="../../styles/contact/contact.css">
-  <script src="../../js/script.js" defer></script>
 </head>
 <body class="form-page">
-  <header class="header">
+  <header class="header header--shared">
     <nav class="navbar" aria-label="Navigimi kryesor">
       <div class="logo">
         <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
@@ -21,12 +20,14 @@
       <ul class="nav-links">
         <li><a href="../index.html">Ballina</a></li>
         <li><a href="../index.html#punet">Punet</a></li>
-        <li><a href="../index.html#kategorite">Kompanite</a></li>
-        <li><a href="../aboutus/aboutus.html">Rreth nesh</a></li>
-        <li><a class="active" href="contact.html" aria-current="page">Kontakt</a></li>
+        <li><a class="nav-label-link" href="../index.html#kategorite">Kompanite</a></li>
+        <li><a class="nav-label-link" href="../aboutus/aboutus.html">Rreth nesh</a></li>
+        <li><a href="contact.html" aria-current="page">Kontakt</a></li>
       </ul>
       <div class="auth-btns">
-        <span class="login-btn"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Kyçu</span>
+        <a href="../auth/signIn.html" class="login-btn">
+          <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Kycu
+        </a>
         <a href="../auth/register.html" class="primary-btn">
           <i class="fa-solid fa-user-plus" aria-hidden="true"></i> Regjistrohu
         </a>
@@ -66,5 +67,7 @@
       </address>
     </section>
   </main>
+
+  <script src="../../js/script.js" defer></script>
 </body>
 </html>

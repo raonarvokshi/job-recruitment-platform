@@ -4,35 +4,6 @@
   background-color: #f3f9fc;
 }
 
-.form-page .header {
-  padding-inline: clamp(16px, calc((100% - 1400px) / 2), 260px);
-  background-color: #fff;
-}
-
-.form-page .navbar,
-.form-page .nav-links,
-.form-page .auth-btns {
-  flex-wrap: wrap;
-}
-
-.form-page .navbar {
-  gap: 16px;
-  padding-block: 8px;
-}
-
-.form-page .nav-links {
-  padding: 0;
-}
-
-.form-page .auth-btns {
-  display: flex;
-  gap: 12px;
-}
-
-.form-page .login-btn {
-  margin: 0;
-}
-
 .form-layout {
   display: flex;
   justify-content: center;

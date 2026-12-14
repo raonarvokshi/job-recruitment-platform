@@ -7,7 +7,7 @@ body {
   box-sizing: border-box;
   /* background-color: #010e62; */
   background-color: #93ccfd;
-  color: #000;
+  color: #000000;
   padding: 50px 20px 30px;
 }
 
@@ -25,6 +25,10 @@ body {
 
 .footer-brand {
   flex: 1.6 1 250px;
+}
+
+.footer-brand .logo {
+  text-decoration: none;
 }
 
 .footer-description {
@@ -75,6 +79,8 @@ body {
   color: #000;
 }
 
+
+
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
@@ -89,7 +95,7 @@ body {
 .footer-copyright {
   margin: 0;
   font-size: 13px;
-  color: #000;
+  color: #000000;
 }
 
 .footer-social {
@@ -99,6 +105,6 @@ body {
 
 .footer-social-link {
   font-size: 18px;
-  color: #000;
+  color: #000000;
   text-decoration: none;
 }
