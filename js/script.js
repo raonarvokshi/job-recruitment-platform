@@ -1,16 +1,10 @@
-document.querySelectorAll("[data-local-form]").forEach((form) => {
-  const status = form.querySelector(".form-status");
-  const submitButton = form.querySelector(".form-submit");
+const submitButton = document.querySelector(".form-submit");
 
-  form.addEventListener("submit", (event) => {
+if (submitButton) {
+  submitButton.addEventListener("click", function (event) {
     event.preventDefault();
-    if (form.dataset.submitMessage) {
-      status.textContent = form.dataset.submitMessage;
-    }
   });
-
-  submitButton.disabled = false;
-});
+}
 
 const passwordToggle = document.querySelector(".password-toggle");
 const passwordInput = document.getElementById("password");

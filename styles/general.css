@@ -25,3 +25,12 @@ html {
   color: inherit;
 }
 
+.primary-btn {
+  color: #000;
+  background-color: #0582cb;
+  color: #fff;
+}
+
+.primary-btn:hover {
+  background-color: #056ba7;
+}
